@@ -1,0 +1,6 @@
+lask
+flask-cors
+requests
+openai
+python-dotenv
+pymupdf 
